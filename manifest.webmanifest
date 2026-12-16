@@ -1,18 +1,18 @@
 {
- "background_color": "#f4f4f0",
- "description": "Brandity PRINT GIFT EVENT roz ka order, print, supplier aur payment tracker. Data sirf device par save hota hai.",
+ "background_color": "#111827",
+ "description": "Brandity roz ka order, print, supplier aur payment tracker. Data sirf device par save hota hai.",
  "display": "standalone",
  "icons": [
   {
    "src": "icons/icon.svg",
    "sizes": "any",
    "type": "image/svg+xml",
-   "purpose": "any maskable"
+   "purpose": "any"
   }
  ],
  "name": "Brandity Main Tracker",
  "scope": "./",
  "short_name": "Brandity",
  "start_url": "./index.html",
- "theme_color": "#f4f4f0"
+ "theme_color": "#111827"
 }
